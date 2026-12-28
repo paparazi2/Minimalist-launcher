@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reels_blocker_description">Still content blocker. When enabled, it blocks the Instagram Reels / YouTube Shorts player, adult sites in browsers and adult apps, and during Strict focus sends distracting/social apps home however they were opened. It does not store or send your content.</string>
+    <string name="admin_description">Prevents uninstalling Still until you turn this off in Settings, so a Strict focus session cannot be escaped by uninstalling the launcher. Still never locks, wipes, or controls your phone.</string>
+</resources>
