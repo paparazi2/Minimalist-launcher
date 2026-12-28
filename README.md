@@ -20,6 +20,8 @@
 <p align="center">
   <a href="still-launcher.apk"><b>⬇️ Download the APK (v2.5)</b></a>
   &nbsp;·&nbsp;
+  <a href="still-status-video.mp4"><b>🎬 Watch the 30-sec promo video</b></a>
+  &nbsp;·&nbsp;
   <a href="#-features">Features</a>
   &nbsp;·&nbsp;
   <a href="#-focus--protection">Focus & Protection</a>
