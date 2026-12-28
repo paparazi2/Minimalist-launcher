@@ -1,7 +1,51 @@
-# Still — Minimalist Launcher
+<p align="center">
+  <img src="banner.png" alt="Still — minimalist launcher" width="100%">
+</p>
 
-A distraction-free Android launcher in the spirit of Minimalist Phone.
-Pure black background, white text, no icons, no widgets, no badges, no wallpaper.
+<h1 align="center">Still — Minimalist Launcher</h1>
+
+<p align="center">
+  <b>Your phone, minus the noise.</b><br>
+  A distraction-free Android launcher with a pure black, text-only home screen —<br>
+  no icons, no widgets, no badges, no wallpaper. Just the time and the apps that matter.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/version-2.5-f59e0b?style=for-the-badge" alt="Version 2.5">
+  <img src="https://img.shields.io/badge/Android-8.0%2B-3ddc84?style=for-the-badge&logo=android&logoColor=white" alt="Android 8.0+">
+  <img src="https://img.shields.io/badge/APK%20size-69%20KB-111111?style=for-the-badge" alt="69 KB">
+  <img src="https://img.shields.io/badge/offline-no%20internet%20permission-334155?style=for-the-badge" alt="Offline">
+</p>
+
+<p align="center">
+  <a href="still-launcher.apk"><b>⬇️ Download the APK (v2.5)</b></a>
+  &nbsp;·&nbsp;
+  <a href="#-features">Features</a>
+  &nbsp;·&nbsp;
+  <a href="#-focus--protection">Focus & Protection</a>
+  &nbsp;·&nbsp;
+  <a href="#build-from-source">Build it yourself</a>
+</p>
+
+---
+
+## 🌑 Why Still?
+
+Modern phones are slot machines. Still turns yours back into a tool:
+
+- 🏠 **Text-only home** — clock, date, and at most **4 pinned apps**. Nothing else.
+- 🔍 **Swipe sideways** — full alphabetical app list with instant search.
+- 🔔 **Swipe down** — Still's own minimalist notification shade, plain text only.
+- 🎯 **Focus mode** — Pomodoro & timers with a Strict Mode you cannot escape early.
+- 🛡️ **Protection Lock** — block Reels, Shorts and adult content for up to **7 days**, no off switch.
+- 📊 **Screen time, daily limits, streaks** — see where your day actually goes.
+- 🪶 **69 KB, fully offline** — no internet permission, no tracking, no ads. Ever.
+
+> Built by [Aditya Yadav](https://github.com/paparazi2) for his Moto Edge 60 Pro.
+> Works on any Android 8.0+ phone.
+
+---
+
 
 ## Features
 
